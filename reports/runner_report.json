@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-23T11:53:14.831009+00:00",
+  "generated_utc": "2026-11-30T12:59:57.796128+00:00",
   "environment": "GITHUB ACTIONS RUNNER",
   "ted": {
     "cpv_syntax": [
@@ -55,7 +55,7 @@
       "url": "https://www.frontex.europa.eu/about-us/open-tenders/",
       "status": 404,
       "verdict": "HTTP 404",
-      "ms": 1246,
+      "ms": 809,
       "error": null,
       "bytes": 19971
     },
@@ -64,43 +64,43 @@
       "url": "https://www.euaa.europa.eu/procurements",
       "status": 200,
       "verdict": "OK",
-      "ms": 1743,
+      "ms": 1660,
       "error": null,
-      "bytes": 84248
+      "bytes": 85180
     },
     {
       "name": "France PLACE (state platform)",
       "url": "https://www.marches-publics.gouv.fr/",
       "status": 200,
       "verdict": "OK",
-      "ms": 2359,
+      "ms": 1513,
       "error": null,
-      "bytes": 59519
+      "bytes": 61104
     },
     {
       "name": "France BOAMP",
       "url": "https://www.boamp.fr/",
       "status": 200,
       "verdict": "OK",
-      "ms": 2053,
+      "ms": 2535,
       "error": null,
-      "bytes": 198214
+      "bytes": 198221
     },
     {
       "name": "Germany service.bund.de",
       "url": "https://www.service.bund.de/",
       "status": 200,
       "verdict": "OK",
-      "ms": 1501,
+      "ms": 818,
       "error": null,
-      "bytes": 20936
+      "bytes": 24193
     },
     {
       "name": "Germany eVergabe",
       "url": "https://www.evergabe-online.de/",
       "status": 400,
       "verdict": "HTTP 400",
-      "ms": 1423,
+      "ms": 917,
       "error": null,
       "bytes": 5331
     },
@@ -109,16 +109,16 @@
       "url": "https://op.europa.eu/en/web/public-procurement/",
       "status": 403,
       "verdict": "FORBIDDEN (needs auth or IP-blocked)",
-      "ms": 161,
+      "ms": 92,
       "error": null,
-      "bytes": 7914
+      "bytes": 7918
     },
     {
       "name": "UNGM public notices",
       "url": "https://www.ungm.org/Public/Notice",
       "status": 200,
       "verdict": "OK",
-      "ms": 802,
+      "ms": 403,
       "error": null,
       "bytes": 144308
     },
@@ -127,34 +127,34 @@
       "url": "https://procurement-notices.undp.org/",
       "status": 200,
       "verdict": "OK",
-      "ms": 1396,
+      "ms": 1021,
       "error": null,
-      "bytes": 199933
+      "bytes": 199941
     },
     {
       "name": "UN interpreter exams (CELP)",
       "url": "https://www.un.org/dgacm/en/content/exams-interpreters",
       "status": 200,
       "verdict": "OK",
-      "ms": 243,
+      "ms": 164,
       "error": null,
-      "bytes": 52287
+      "bytes": 52319
     },
     {
       "name": "African Union bids",
       "url": "https://au.int/en/bids",
       "status": 200,
       "verdict": "OK",
-      "ms": 159,
+      "ms": 247,
       "error": null,
-      "bytes": 117486
+      "bytes": 122917
     },
     {
       "name": "AfDB procurement",
       "url": "https://www.afdb.org/en/projects-and-operations/procurement",
       "status": 403,
       "verdict": "BLOCKED (WAF/bot-wall)",
-      "ms": 210,
+      "ms": 82,
       "error": null,
       "bytes": 5783
     },
@@ -163,7 +163,7 @@
       "url": "https://europa.eu/interpretation/freelance_en.html",
       "status": 200,
       "verdict": "OK",
-      "ms": 932,
+      "ms": 547,
       "error": null,
       "bytes": 69960
     },
@@ -172,7 +172,7 @@
       "url": "https://europa.eu/interpretation/doc/aci_test_calendar.pdf",
       "status": 200,
       "verdict": "OK",
-      "ms": 1111,
+      "ms": 795,
       "error": null,
       "bytes": 180702
     },
@@ -181,7 +181,7 @@
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
       "status": 200,
       "verdict": "OK",
-      "ms": 901,
+      "ms": 578,
       "error": null,
       "bytes": 59961
     },
@@ -190,7 +190,7 @@
       "url": "https://www.base.gov.pt/Base4/en/",
       "status": 200,
       "verdict": "OK",
-      "ms": 1551,
+      "ms": 882,
       "error": null,
       "bytes": 95516
     },
@@ -199,7 +199,7 @@
       "url": "https://www.gca.gov.uk/agreements/RM6302",
       "status": 200,
       "verdict": "OK",
-      "ms": 1455,
+      "ms": 2618,
       "error": null,
       "bytes": 123483
     },
@@ -208,7 +208,7 @@
       "url": "https://tenders.etimad.sa/Tender/AllTendersForVisitor?PageNumber=1",
       "status": 200,
       "verdict": "OK",
-      "ms": 2706,
+      "ms": 2157,
       "error": null,
       "bytes": 199862
     },
@@ -217,7 +217,7 @@
       "url": "https://monaqasat.mof.gov.qa/",
       "status": 0,
       "verdict": "UNREACHABLE",
-      "ms": 3197,
+      "ms": 1693,
       "error": "URLError: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:1011)>",
       "bytes": 0
     },
@@ -226,25 +226,25 @@
       "url": "https://capt.gov.kw/en/",
       "status": 403,
       "verdict": "BLOCKED (WAF/bot-wall)",
-      "ms": 135,
+      "ms": 81,
       "error": null,
-      "bytes": 5599
+      "bytes": 5621
     },
     {
       "name": "Bahrain Tender Board",
       "url": "https://www.tenderboard.gov.bh/Tenders/PublicTenders/",
       "status": 200,
       "verdict": "OK",
-      "ms": 3161,
+      "ms": 2702,
       "error": null,
-      "bytes": 86186
+      "bytes": 86150
     },
     {
       "name": "Oman Tender Board",
       "url": "https://etendering.tenderboard.gov.om/product/publicDash",
       "status": 200,
       "verdict": "OK",
-      "ms": 6512,
+      "ms": 5506,
       "error": null,
       "bytes": 195772
     },
@@ -253,7 +253,7 @@
       "url": "https://esupply.dubai.gov.ae/",
       "status": 200,
       "verdict": "OK",
-      "ms": 578,
+      "ms": 422,
       "error": null,
       "bytes": 264
     },
@@ -262,7 +262,7 @@
       "url": "https://www.tuneps.tn/",
       "status": 0,
       "verdict": "UNREACHABLE",
-      "ms": 593,
+      "ms": 523,
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
       "bytes": 0
     },
@@ -271,7 +271,7 @@
       "url": "https://www.marchespublics.gov.tn/",
       "status": 0,
       "verdict": "UNREACHABLE",
-      "ms": 762,
+      "ms": 479,
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
       "bytes": 0
     }
